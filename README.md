@@ -57,3 +57,11 @@ python app.py
 Pearson 相关中位 0.761（top-100 基因 0.925）；Dixit 2016 中位 0.873。
 方向和量级可信，但这些经典数据集模型大概率训过，泛化成绩仍待
 用未见数据验证。
+
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE) for details.
+
